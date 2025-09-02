@@ -1,0 +1,94 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1C93D045-576D-C0FD-CC0F-86E641D0FAD8" name="COMPARTIDA_ANEXO">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:46:19 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="COMPARTIDA_id_residencia" id="699ED696-DC8E-6ABC-5E5C-32ECFAC3E5CA">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:46:19 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D8A7DDF7-BBC2-B88F-1000-60181533BD31" referredColumn="50E42E4A-D048-BB0F-D8B0-ECCB254EBF0D"/>
+</associations>
+</Column>
+<Column name="COMPARTIDA_id_habitacion" id="06E282B9-E84F-9AF5-2923-F33A298FC365">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:46:19 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D8A7DDF7-BBC2-B88F-1000-60181533BD31" referredColumn="2C1FAEB9-0B7A-7671-6BE0-CF1E6C314710"/>
+</associations>
+</Column>
+<Column name="ANEXO_id_anexo" id="77DCA52D-7F29-C2DD-0B7E-572CB2BBA56E">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:46:19 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B1654DA9-8A69-A131-B66E-7755EF199DC7" referredColumn="FA5B4867-8CBA-D660-BC52-F3AFA8DE58C9"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="370493FE-DB09-E5A6-FC6A-DE34BF53BEC7" name="Relation_19_PK">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:46:19 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="699ED696-DC8E-6ABC-5E5C-32ECFAC3E5CA"/>
+<colUsage columnID="06E282B9-E84F-9AF5-2923-F33A298FC365"/>
+<colUsage columnID="77DCA52D-7F29-C2DD-0B7E-572CB2BBA56E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BE4AABDE-9551-7C5D-5FF6-62936874CB84" name="Relation_19_COMPARTIDA_FK">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:46:19 UTC</createdTime>
+<generatorID>0A6242AB-8918-1059-6685-25CDA5741FCD</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="699ED696-DC8E-6ABC-5E5C-32ECFAC3E5CA"/>
+<colUsage columnID="06E282B9-E84F-9AF5-2923-F33A298FC365"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F7687152-9336-FF34-0F46-EDC65E7EA785" name="Relation_19_ANEXO_FK">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:46:19 UTC</createdTime>
+<generatorID>0A6242AB-8918-1059-6685-25CDA5741FCD</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="77DCA52D-7F29-C2DD-0B7E-572CB2BBA56E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

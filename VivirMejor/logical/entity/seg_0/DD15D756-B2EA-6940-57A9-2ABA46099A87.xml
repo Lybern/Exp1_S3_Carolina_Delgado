@@ -1,0 +1,60 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="DD15D756-B2EA-6940-57A9-2ABA46099A87" name="APODERADO">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-01 09:45:43 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="3D5EB72E-ECB0-763D-64F9-C79ADA9EC2CB" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<hierarchicalParent>C9F9959C-DCFC-DE98-6EB1-DE3AA30B24C8</hierarchicalParent>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="contacto_telefono" id="D062BC9F-A4D0-32BB-1E27-78BA301B8293">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-01 09:46:28 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="3D5EB72E-ECB0-763D-64F9-C79ADA9EC2CB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>11</dataTypePrecision>
+<ownDataTypeParameters>,11,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="contacto_email" id="9C158357-7159-B192-EA69-27AE23F77DF7">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:18:26 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="3D5EB72E-ECB0-763D-64F9-C79ADA9EC2CB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>256</dataTypeSize>
+<ownDataTypeParameters>256,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="relacion_con_residente" id="715D0FCF-C2E6-7B7D-6412-62A84BEB5174">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:18:49 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="3D5EB72E-ECB0-763D-64F9-C79ADA9EC2CB" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>256</dataTypeSize>
+<ownDataTypeParameters>256,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>

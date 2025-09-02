@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="habitacion_residencia" directorySegmentName="seg_0" id="4479747F-40F2-8B64-AFCF-FACBEA423E9E">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-01 23:47:33 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="3D5EB72E-ECB0-763D-64F9-C79ADA9EC2CB" value="true"/>
+</engineerTo>
+<targetPk>08AD9C37-BD36-F15F-79D1-598967EB8D2A</targetPk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>D8FD03AC-FA0B-10FC-9F2E-920884C605DB</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>69282750-B7A9-29F5-8A28-8DEA5748FD49</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

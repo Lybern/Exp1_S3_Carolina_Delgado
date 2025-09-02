@@ -1,0 +1,99 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="0437FB12-52CB-B19F-6F4B-AAA79D3F16A5" name="PERSONAL">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-01 09:27:54 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="A5A456CB-81A0-B3A6-1F91-2C1D58D7784A" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="rut" id="FFED2A4D-0B30-CAFB-4D06-2D835A607A61">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-01 09:28:09 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="A5A456CB-81A0-B3A6-1F91-2C1D58D7784A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>12,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="3AEE23EE-45CD-1E18-4F83-E10AD22FDAB9">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-01 09:27:59 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="A5A456CB-81A0-B3A6-1F91-2C1D58D7784A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>256</dataTypeSize>
+<ownDataTypeParameters>256,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_ingreso" id="C2626F81-3963-1A79-51EE-FDECE8094BD3">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-01 09:28:13 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="A5A456CB-81A0-B3A6-1F91-2C1D58D7784A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="activo" id="49F95B17-5F61-2B0C-9078-C63D5115F0AD">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 00:54:49 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="A5A456CB-81A0-B3A6-1F91-2C1D58D7784A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_residencia" id="DE3E4C97-1123-F5C2-3F5F-215263D6B308">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:04:15 UTC</createdTime>
+<generatorID>E0C99E26-2CCA-7EBD-D01F-30EAFC30313A</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="A5A456CB-81A0-B3A6-1F91-2C1D58D7784A" value="true"/>
+</engineerTo>
+<referedAttribute>13C89840-FEBE-0908-803B-318842EBF49A</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="26301F6E-6F76-B4FE-8981-939A2CE030A2" name="PERSONAL PK">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-01 09:28:05 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="A5A456CB-81A0-B3A6-1F91-2C1D58D7784A" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>FFED2A4D-0B30-CAFB-4D06-2D835A607A61</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

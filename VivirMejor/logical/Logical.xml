@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="2FCFF3BB-788B-96CE-B7AF-0A262EADDC21" mainViewID="E071C27A-04AC-71FE-AD14-2F278D0EED26">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-01 08:35:54 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

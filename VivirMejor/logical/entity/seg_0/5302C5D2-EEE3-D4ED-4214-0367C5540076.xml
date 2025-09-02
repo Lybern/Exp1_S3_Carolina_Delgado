@@ -1,0 +1,46 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="5302C5D2-EEE3-D4ED-4214-0367C5540076" name="RESIDENTES">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-01 08:47:10 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="3D5EB72E-ECB0-763D-64F9-C79ADA9EC2CB" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<hierarchicalParent>C9F9959C-DCFC-DE98-6EB1-DE3AA30B24C8</hierarchicalParent>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="autonomia" id="DFD4A030-C791-52BE-316D-6CBA89E9C2DF">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-01 08:52:18 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="3D5EB72E-ECB0-763D-64F9-C79ADA9EC2CB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="historial_clinico" id="D7D3B630-433B-6403-6015-BE64D6E613D1">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-01 08:52:40 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="3D5EB72E-ECB0-763D-64F9-C79ADA9EC2CB" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>2048</dataTypeSize>
+<ownDataTypeParameters>2048,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>

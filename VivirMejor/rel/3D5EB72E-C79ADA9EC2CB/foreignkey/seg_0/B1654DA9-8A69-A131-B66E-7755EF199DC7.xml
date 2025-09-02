@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B1654DA9-8A69-A131-B66E-7755EF199DC7" containerWithKeyObject="1C93D045-576D-C0FD-CC0F-86E641D0FAD8" localFKIndex="F7687152-9336-FF34-0F46-EDC65E7EA785" name="Relation_19_ANEXO_FK">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:46:19 UTC</createdTime>
+<generatorID>0A6242AB-8918-1059-6685-25CDA5741FCD</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<referredTableLongName>ANEXO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>8E648CDE-4328-7DDD-F0BA-9A65E6BE07D9</referredTableID>
+<keyObject>FFE70593-6C3B-1DB5-2111-FFE0522038D7</keyObject>
+<referredKeyID>FFE70593-6C3B-1DB5-2111-FFE0522038D7</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_anexo</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

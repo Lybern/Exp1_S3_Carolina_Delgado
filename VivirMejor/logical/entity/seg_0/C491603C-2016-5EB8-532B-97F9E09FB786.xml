@@ -1,0 +1,49 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="C491603C-2016-5EB8-532B-97F9E09FB786" name="MEDICO">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-01 09:22:14 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="A5A456CB-81A0-B3A6-1F91-2C1D58D7784A" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<hierarchicalParent>0437FB12-52CB-B19F-6F4B-AAA79D3F16A5</hierarchicalParent>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="especialidad" id="BA0DAFE8-86FB-AB18-8A43-79E29480527F">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-01 09:23:26 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="A5A456CB-81A0-B3A6-1F91-2C1D58D7784A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rut" id="5B18FF17-0F96-7B5A-D4E2-AB64F651C689">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:24:33 UTC</createdTime>
+<generatorID>CE450032-CD3D-D076-7628-29C329916C97</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="A5A456CB-81A0-B3A6-1F91-2C1D58D7784A" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>FFED2A4D-0B30-CAFB-4D06-2D835A607A61</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>

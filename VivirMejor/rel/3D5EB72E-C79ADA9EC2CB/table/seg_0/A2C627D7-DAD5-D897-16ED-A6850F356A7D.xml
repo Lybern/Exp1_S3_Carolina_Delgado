@@ -1,0 +1,64 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A2C627D7-DAD5-D897-16ED-A6850F356A7D" name="PERMANENTE">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>A8DA146D-BCD7-CBC6-E8C4-45F0D78399BC</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut" id="F2AAED57-7D93-47F8-FC8A-FD19CF359FE5">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>CE5392CE-571E-F753-E175-C3782A584E97</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C57DB248-EFEC-85DE-F719-4143693D94A3" referredColumn="BE68A98D-F270-EAB4-D7F2-9B82B26A75DF"/>
+</associations>
+</Column>
+<Column name="seguimiento_clinico" id="771E51E3-E9AE-D10E-74E1-AABDC71B8662">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>7BA3CC35-FE3A-BD41-E2E4-E0490AB3FD96</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>2048</dataTypeSize>
+<ownDataTypeParameters>2048,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4B508953-B786-AA10-E772-12739B786CB0" name="PERMANENTE_PK">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>613A5811-39D4-1FEC-5391-506FB5F405A8</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F2AAED57-7D93-47F8-FC8A-FD19CF359FE5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1B566E89-34CC-34D7-8438-432CCABB9EFA" name="PERMANENTE_RESIDENTES_FK">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>C7EFFF03-0828-ADC6-56C9-DC6FBA275097</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F2AAED57-7D93-47F8-FC8A-FD19CF359FE5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

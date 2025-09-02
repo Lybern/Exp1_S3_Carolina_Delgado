@@ -1,0 +1,91 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0D6ED024-C5EB-1775-91F7-60750E65203C" name="HABITACION">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>D8FD03AC-FA0B-10FC-9F2E-920884C605DB</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_residencia" id="87B9A568-4926-F219-2AF2-F3011E303D4F">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>93FBEB0B-7447-CEAA-092E-4DBFCFE1F10C</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A5DD0E9D-F724-0923-CCF6-4ACF5EEFC9D7" referredColumn="A5B02862-E795-96C6-D0D4-2A88AC87C60E"/>
+</associations>
+</Column>
+<Column name="id_habitacion" id="1C49D889-2711-A698-2C14-6B06803AF477">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>4F8A0859-4744-C0D5-D5D1-99196A28177F</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="38DC73AF-91A0-EC97-A7B9-DE5CE5665D6C">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>EAF129F7-9498-B5D5-CA38-EF2115153A51</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>256</dataTypeSize>
+<ownDataTypeParameters>256,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="numero_habitacion" id="D2D076E8-612D-8153-6D7F-AD2DF66648A3">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>E6B13534-620B-6C61-A67B-292C3B9C2750</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B93BD198-B1D6-BC60-6996-AAB020FAE831" name="HABITACION_PK">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>64BF53F5-B798-999D-A847-4483E0432A2E</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="87B9A568-4926-F219-2AF2-F3011E303D4F"/>
+<colUsage columnID="1C49D889-2711-A698-2C14-6B06803AF477"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="54793ABA-D026-EDFB-2EC1-EF0C885B5E89" name="HABITACION_RESIDENCIA_FK">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 02:00:20 UTC</createdTime>
+<generatorID>4479747F-40F2-8B64-AFCF-FACBEA423E9E</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="87B9A568-4926-F219-2AF2-F3011E303D4F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

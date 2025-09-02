@@ -1,0 +1,74 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F7DB4642-EA51-34AC-C3CA-9C4AC1DE1D32" name="RESIDENCIA">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>69282750-B7A9-29F5-8A28-8DEA5748FD49</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_residencia" id="A5B02862-E795-96C6-D0D4-2A88AC87C60E">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>13C89840-FEBE-0908-803B-318842EBF49A</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="D794C6AF-4829-670A-2A9C-849A87ECB289">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>58BE096B-EA41-76FB-55EA-2C65443F689D</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>256</dataTypeSize>
+<ownDataTypeParameters>256,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="direccion" id="61A138E6-04C8-7F64-A699-77DF4572FED5">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>8FDCE265-1D0D-82F6-6FDF-DA8E1AA85F7F</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>256</dataTypeSize>
+<ownDataTypeParameters>256,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="numero_habitaciones" id="B9DE9324-D863-4E80-AF84-1BAAA56F6454">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>5565A55E-9A45-0F24-22BD-A74989D8738E</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2AB61245-690E-64C2-6482-A01AA144C91C" name="RESIDENCIA_PK">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>08AD9C37-BD36-F15F-79D1-598967EB8D2A</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A5B02862-E795-96C6-D0D4-2A88AC87C60E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

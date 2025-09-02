@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<InheritanceRelation class="oracle.dbtools.crest.model.design.logical.InheritanceRelation" name="Hierarchy_10" directorySegmentName="seg_0" id="4DE4F5A1-F8FD-09E3-3067-DC3354210400">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 00:23:32 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="A5A456CB-81A0-B3A6-1F91-2C1D58D7784A" value="true"/>
+</engineerTo>
+<identifying>false</identifying>
+<nameOnSource>Super Type</nameOnSource>
+<nameOnTarget>Sub Type</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceEntity>C9F9959C-DCFC-DE98-6EB1-DE3AA30B24C8</sourceEntity>
+<targetEntity>5302C5D2-EEE3-D4ED-4214-0367C5540076</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</InheritanceRelation>

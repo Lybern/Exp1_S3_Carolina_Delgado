@@ -1,0 +1,171 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D07B62C2-E059-9FF7-0271-88C08C36C0E2" name="CONTRATO">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>B9B96E41-CCF8-12BA-EC92-2B04892B7D1E</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_contrato" id="9913BA28-EC57-3281-D099-15EE6D0BF581">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>4CEA5EB0-13D2-2107-5D16-F970F1A44380</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_inicio" id="3973F7BE-EF2C-3556-7DF3-8B64045E316F">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>6C453235-3385-E693-B006-315F1E89E4D8</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_termino" id="085EA4A2-342C-219C-B74E-3F4D44512075">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>769FD8A5-B9DE-98FB-5319-DA62F7BFD7F9</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="es_indefinido" id="914BCC14-CDDF-D8F2-AF6E-3E1E447EAC9B">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>21EDD110-283A-AF82-03A7-9B65513A6713</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo_financiamiento" id="C68A2E3C-3694-AF3D-21DC-0EB1364C4D6B">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>D5FBE91A-AA5E-D59D-B34A-6A1163111DB0</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>256</dataTypeSize>
+<ownDataTypeParameters>256,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PERSONA_rut" id="A0405384-D08E-4000-AA8B-D2FEFD4E985B">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>263F25C8-5894-00E9-AD7E-E2C5A01090C8</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1DBB2E92-7111-096E-4ACB-5B81214CD805" referredColumn="A7E8BAA6-C46F-5720-373A-8037DD010C8E"/>
+</associations>
+</Column>
+<Column name="RESIDENTES_rut" id="CE8DD470-6515-BA92-8698-44F41D801523">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 02:00:20 UTC</createdTime>
+<generatorID>4913D1F9-C628-9120-62FD-089157FADFBC</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="17613E09-AB36-23FE-9704-79BA334D816D" referredColumn="BE68A98D-F270-EAB4-D7F2-9B82B26A75DF"/>
+</associations>
+</Column>
+<Column name="APODERADO_rut" id="F47064A7-066E-6A3F-A490-5531E23AFB23">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 02:00:20 UTC</createdTime>
+<generatorID>EE5C236D-281A-B2E8-2BC8-F277645B205A</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="307FD9E4-2474-8103-ECDD-E8217D08EC6E" referredColumn="B3C9B890-6277-1B7E-9C28-B70847102952"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="1E10BCCD-0296-561A-B863-F12FE2BA2315" name="CONTRATO_PK">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>4AED0277-A50E-69F1-55DD-2E7F5517B81D</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9913BA28-EC57-3281-D099-15EE6D0BF581"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8317FB74-AB19-FBA6-12BC-1BDE1B63D81E" name="CONTRATO_PERSONA_FK">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:38:20 UTC</createdTime>
+<generatorID>60F730AD-28A6-986C-4A4F-803CA22D62B4</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A0405384-D08E-4000-AA8B-D2FEFD4E985B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8088F004-0A6D-5B9F-6000-1E7AD86E0743" name="CONTRATO_APODERADO_FK">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 02:00:20 UTC</createdTime>
+<generatorID>C0E07384-CECA-E183-6FE2-C0BA5D419BE3</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F47064A7-066E-6A3F-A490-5531E23AFB23"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8B85008E-E6FC-5E2C-A8BF-684C415ADE37" name="CONTRATO_RESIDENTES_FK">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 02:00:20 UTC</createdTime>
+<generatorID>D0214125-E5BF-882C-3FB7-29CCFCBDBEF9</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CE8DD470-6515-BA92-8698-44F41D801523"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

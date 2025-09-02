@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKArc class="oracle.dbtools.crest.model.design.relational.FKArc" directorySegmentName="seg_0" id="2C5624DE-FE97-69A5-6988-F1D5315ADA6F" name="FKArc_4">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:46:19 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<mandatory>false</mandatory>
+<reverseArc>true</reverseArc>
+<table>0D6ED024-C5EB-1775-91F7-60750E65203C</table>
+<fkeys>
+<fkeyID>351AEA31-E037-502B-8F41-CC134792814E</fkeyID>
+<fkeyID>FA72D29C-5F04-B1B1-D28D-CBE3206E8323</fkeyID>
+</fkeys>
+</FKArc>

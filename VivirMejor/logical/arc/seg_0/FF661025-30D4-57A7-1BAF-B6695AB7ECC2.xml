@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Arc class="oracle.dbtools.crest.model.design.logical.Arc" directorySegmentName="seg_0" id="FF661025-30D4-57A7-1BAF-B6695AB7ECC2" name="Arc_1">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:56:20 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="3D5EB72E-ECB0-763D-64F9-C79ADA9EC2CB" value="true"/>
+</engineerTo>
+<entity>6F98F7B1-5AD1-FE9B-CACC-EF789D2805ED</entity>
+<relations>
+<relationID>0A6242AB-8918-1059-6685-25CDA5741FCD</relationID>
+<relationID>FDE2CF82-B398-A8BF-0D45-31F83289BD5E</relationID>
+</relations>
+</Arc>

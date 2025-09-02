@@ -1,0 +1,34 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="medico_supervisor" directorySegmentName="seg_0" id="CE450032-CD3D-D076-7628-29C329916C97">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-01 09:58:26 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="A5A456CB-81A0-B3A6-1F91-2C1D58D7784A" value="true"/>
+</engineerTo>
+<targetPk>26301F6E-6F76-B4FE-8981-939A2CE030A2</targetPk>
+<identifying>false</identifying>
+<nameOnSource>Jefe</nameOnSource>
+<nameOnTarget>Supervisor</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>C491603C-2016-5EB8-532B-97F9E09FB786</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>C491603C-2016-5EB8-532B-97F9E09FB786</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<attribute name="medico_jefe" id="BA4848AA-5B49-891F-F78F-7ACC7BD14100">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-01 10:02:45 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="A5A456CB-81A0-B3A6-1F91-2C1D58D7784A" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</attribute>
+</attributes>
+</Relation>

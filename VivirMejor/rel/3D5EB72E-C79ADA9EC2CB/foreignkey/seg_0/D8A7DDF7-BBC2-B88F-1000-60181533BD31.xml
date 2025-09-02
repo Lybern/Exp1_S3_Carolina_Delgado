@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="D8A7DDF7-BBC2-B88F-1000-60181533BD31" containerWithKeyObject="1C93D045-576D-C0FD-CC0F-86E641D0FAD8" localFKIndex="BE4AABDE-9551-7C5D-5FF6-62936874CB84" name="Relation_19_COMPARTIDA_FK">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:46:19 UTC</createdTime>
+<generatorID>0A6242AB-8918-1059-6685-25CDA5741FCD</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<referredTableLongName>COMPARTIDA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E5426E07-52CF-C660-80D6-C2D491ACCF5A</referredTableID>
+<keyObject>777DA444-2EE8-6786-52F2-21B33F85BC80</keyObject>
+<referredKeyID>777DA444-2EE8-6786-52F2-21B33F85BC80</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_residencia,id_habitacion</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

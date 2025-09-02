@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="COMPARTIDA_ANEXO" directorySegmentName="seg_0" id="0A6242AB-8918-1059-6685-25CDA5741FCD">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:45:52 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="3D5EB72E-ECB0-763D-64F9-C79ADA9EC2CB" value="true"/>
+</engineerTo>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>367E2BF3-04F1-52F6-3405-F2F0F3CB3F02</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>6F98F7B1-5AD1-FE9B-CACC-EF789D2805ED</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

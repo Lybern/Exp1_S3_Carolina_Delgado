@@ -1,0 +1,98 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D45ACEC5-F6D0-884F-76F1-1D9E18CD14FA" name="INDIVIDUAL">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:46:19 UTC</createdTime>
+<generatorID>B2D13C13-D790-DDC6-3508-5FF4B5D8F1F7</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_residencia" id="D182E94C-6F70-AC99-B84A-2F5D03B664F2">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:46:19 UTC</createdTime>
+<generatorID>93FBEB0B-7447-CEAA-092E-4DBFCFE1F10C</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FA72D29C-5F04-B1B1-D28D-CBE3206E8323" referredColumn="87B9A568-4926-F219-2AF2-F3011E303D4F"/>
+</associations>
+</Column>
+<Column name="id_habitacion" id="2EAE0F6B-D5BE-6CA8-FB54-6F1D58D198FD">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:46:19 UTC</createdTime>
+<generatorID>4F8A0859-4744-C0D5-D5D1-99196A28177F</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FA72D29C-5F04-B1B1-D28D-CBE3206E8323" referredColumn="1C49D889-2711-A698-2C14-6B06803AF477"/>
+</associations>
+</Column>
+<Column name="ANEXO_id_anexo" id="E612C847-3A5F-A499-19F7-BF2031620D2B">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:46:19 UTC</createdTime>
+<generatorID>3D4BE3F6-1660-A36B-3FAE-E45C71BB9794</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D3AD212B-3C9D-D4C9-082C-5BAFED5D3DB8" referredColumn="FA5B4867-8CBA-D660-BC52-F3AFA8DE58C9"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="03CACFCF-E46C-758B-9F96-06F71D0772CB" name="INDIVIDUAL_PK">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:46:19 UTC</createdTime>
+<generatorID>64BF53F5-B798-999D-A847-4483E0432A2E</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D182E94C-6F70-AC99-B84A-2F5D03B664F2"/>
+<colUsage columnID="2EAE0F6B-D5BE-6CA8-FB54-6F1D58D198FD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DB4D99C7-504D-C141-AD48-87E3C27D0B27" name="INDIVIDUAL_HABITACION_FK">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:46:19 UTC</createdTime>
+<generatorID>F0FFF5B3-D9CB-9D32-C209-D69AA8EDC1DF</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D182E94C-6F70-AC99-B84A-2F5D03B664F2"/>
+<colUsage columnID="2EAE0F6B-D5BE-6CA8-FB54-6F1D58D198FD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FBCEFFA0-E2EF-FDFD-C6DD-AA6EACC8E3D8" name="INDIVIDUAL_ANEXO_FK">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 02:00:20 UTC</createdTime>
+<generatorID>FDE2CF82-B398-A8BF-0D45-31F83289BD5E</generatorID>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E612C847-3A5F-A499-19F7-BF2031620D2B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

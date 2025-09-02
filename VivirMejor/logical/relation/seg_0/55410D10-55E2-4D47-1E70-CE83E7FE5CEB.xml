@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="contrato_anexo" directorySegmentName="seg_0" id="55410D10-55E2-4D47-1E70-CE83E7FE5CEB">
+<createdBy>oyash</createdBy>
+<createdTime>2025-09-02 01:14:35 UTC</createdTime>
+<ownerDesignName>VivirMejor</ownerDesignName>
+<engineerTo>
+<item key="3D5EB72E-ECB0-763D-64F9-C79ADA9EC2CB" value="true"/>
+</engineerTo>
+<sourcePk>4AED0277-A50E-69F1-55DD-2E7F5517B81D</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B9B96E41-CCF8-12BA-EC92-2B04892B7D1E</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>6F98F7B1-5AD1-FE9B-CACC-EF789D2805ED</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
